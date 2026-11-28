@@ -1,0 +1,90 @@
+{
+  "roots": {
+    "Cargo.toml": {
+      "target_dir": "target",
+      "members": [
+        {
+          "name": "tracing-request-level",
+          "version": "0.1.0",
+          "manifest": "Cargo.toml",
+          "dependencies": [
+            {
+              "name": "axum",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "http",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "http-body-util",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "protify",
+              "kind": "normal",
+              "manifest": null,
+              "features": [
+                "tonic"
+              ],
+              "optional": true
+            },
+            {
+              "name": "tokio",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "tonic",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "tower",
+              "kind": "normal",
+              "manifest": null,
+              "optional": true
+            },
+            {
+              "name": "tracing",
+              "kind": "normal",
+              "manifest": null
+            },
+            {
+              "name": "tracing-subscriber",
+              "kind": "normal",
+              "manifest": null,
+              "features": [
+                "registry"
+              ]
+            }
+          ],
+          "targets": [
+            {
+              "name": "tracing_request_level",
+              "kinds": [
+                "lib"
+              ],
+              "tests": true,
+              "doctest": true,
+              "source": "src/lib.rs",
+              "requires_features": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "manifests": {
+    "Cargo.toml": "278645a850df110ff547a11bc683c699f2fdca9b20de14d34ef4f931c3b8e75e"
+  },
+  "layout": "b1a35a68f14e696205874893c07fd24fdb88882b47c23cc0e0c80a30c7d53759"
+}

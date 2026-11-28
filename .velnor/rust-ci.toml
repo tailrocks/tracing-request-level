@@ -1,0 +1,21 @@
+# Generator input for velnor-gen. Run `velnor-gen --root . generate` after a change.
+# The runner is the repository's own velnor runner; its label spells like a
+# GitHub-hosted image, so it declares `hosted`.
+runner = "ubuntu-26.04"
+hosted = true
+required_check = "Required"
+default_branch = "main"
+# One small crate: one job pays the set-up cost once.
+shape = "one-job"
+
+# The crate's features carry most of its code (axum, tonic, request-context),
+# and the local mise tasks run with --all-features. Run the same lane in CI.
+[[test_lane]]
+root = "."
+all_features = true
+lint = true
+doc = true
+
+[[lint]]
+kind = "jactionlint"
+config = ".github/jactionlint.yaml"
