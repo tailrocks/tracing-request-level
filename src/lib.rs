@@ -347,7 +347,7 @@ where
 /// - `TRACE`: logs the gRPC method path and whether the call succeeded after each call.
 ///
 /// Usage with tonic channel:
-/// ```ignore
+/// ```text
 /// use tower::ServiceBuilder;
 /// use tracing_request_level::GrpcClientLoggingLayer;
 ///
@@ -435,7 +435,7 @@ pub fn validate_message<M: protify::ValidatedMessage>(
 ///
 /// # Usage
 ///
-/// ```ignore
+/// ```text
 /// use tracing_request_level::impl_validated_service;
 ///
 /// impl_validated_service!(
