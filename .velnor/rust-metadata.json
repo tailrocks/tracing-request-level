@@ -39,12 +39,18 @@
               "name": "tokio",
               "kind": "normal",
               "manifest": null,
+              "features": [
+                "rt"
+              ],
               "optional": true
             },
             {
               "name": "tonic",
               "kind": "normal",
               "manifest": null,
+              "features": [
+                "codegen"
+              ],
               "optional": true
             },
             {
@@ -84,7 +90,7 @@
     }
   },
   "manifests": {
-    "Cargo.toml": "278645a850df110ff547a11bc683c699f2fdca9b20de14d34ef4f931c3b8e75e"
+    "Cargo.toml": "d961511b2238320f4b7aa24da3e86cc55c2e6277018e413bcda11e50bfe23c7e"
   },
   "layout": "b1a35a68f14e696205874893c07fd24fdb88882b47c23cc0e0c80a30c7d53759"
 }
