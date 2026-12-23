@@ -84,6 +84,15 @@
               "source": "src/lib.rs",
               "requires_features": false
             }
+          ],
+          "features": [
+            "axum",
+            "default",
+            "grpc-server-interceptor",
+            "request-context",
+            "tonic-client",
+            "tonic-client-logging",
+            "tonic-server"
           ]
         }
       ]
